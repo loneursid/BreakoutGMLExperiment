@@ -1,0 +1,5 @@
+# GameMaker cache and temp files
+.cache/
+Temp/
+*.yyo
+*.gml.original

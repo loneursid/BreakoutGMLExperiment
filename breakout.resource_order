@@ -1,0 +1,16 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Sounds","order":1,"path":"folders/Sounds.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_ball","order":1,"path":"objects/obj_ball/obj_ball.yy",},
+    {"name":"obj_brick","order":3,"path":"objects/obj_brick/obj_brick.yy",},
+    {"name":"obj_hud","order":4,"path":"objects/obj_hud/obj_hud.yy",},
+    {"name":"obj_paddle","order":2,"path":"objects/obj_paddle/obj_paddle.yy",},
+    {"name":"rm_game","order":9,"path":"rooms/rm_game/rm_game.yy",},
+    {"name":"scr_audio","order":6,"path":"scripts/scr_audio/scr_audio.yy",},
+    {"name":"scr_collision","order":8,"path":"scripts/scr_collision/scr_collision.yy",},
+    {"name":"scr_constants","order":5,"path":"scripts/scr_constants/scr_constants.yy",},
+    {"name":"scr_draw","order":7,"path":"scripts/scr_draw/scr_draw.yy",},
+  ],
+}
